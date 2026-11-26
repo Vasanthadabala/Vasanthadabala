@@ -76,9 +76,72 @@ I build native apps: **Kotlin + Jetpack Compose** on Android, and **Swift + Swif
 
 **iOS and macOS**
 
+*Core*
+
 [![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://www.swift.org/)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/swiftui/)
+[![AppKit](https://img.shields.io/badge/AppKit-000000?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/appkit)
+[![Swift Concurrency](https://img.shields.io/badge/Swift%20Concurrency-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/)
+[![Combine](https://img.shields.io/badge/Combine-000000?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/combine)
+[![Observation](https://img.shields.io/badge/Observation-0D96F6?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/documentation/observation)
+[![MVVM](https://img.shields.io/badge/MVVM-007AFF?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/documentation/swiftui/model-data)
+[![The Composable Architecture](https://img.shields.io/badge/The%20Composable%20Architecture-5856D6?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/pointfreeco/swift-composable-architecture)
+
+*Data, networking & services*
+
+[![SwiftData](https://img.shields.io/badge/SwiftData-0D96F6?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/documentation/swiftdata)
+[![CloudKit](https://img.shields.io/badge/CloudKit-3693F3?style=for-the-badge&logo=icloud&logoColor=white)](https://developer.apple.com/documentation/cloudkit)
+[![Realm](https://img.shields.io/badge/Realm-39477F?style=for-the-badge)](https://github.com/realm/realm-swift)
+[![URLSession & Alamofire](https://img.shields.io/badge/URLSession%20%26%20Alamofire-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/Alamofire/Alamofire)
+[![WebSockets](https://img.shields.io/badge/WebSockets-5856D6?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/documentation/foundation/urlsessionwebsockettask)
+[![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/docs/ios/setup)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://github.com/supabase/supabase-swift)
+[![RevenueCat](https://img.shields.io/badge/RevenueCat-F25A5A?style=for-the-badge&logo=revenuecat&logoColor=white)](https://www.revenuecat.com/)
+[![Kingfisher & SDWebImage](https://img.shields.io/badge/Kingfisher%20%26%20SDWebImage-007AFF?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/onevcat/Kingfisher)
+
+*Apple frameworks*
+
+[![HealthKit](https://img.shields.io/badge/HealthKit-FF2D55?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/healthkit)
+[![WidgetKit](https://img.shields.io/badge/WidgetKit-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/widgetkit)
+[![Live Activities](https://img.shields.io/badge/Live%20Activities-5856D6?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/activitykit)
+[![StoreKit](https://img.shields.io/badge/StoreKit-007AFF?style=for-the-badge&logo=appstore&logoColor=white)](https://developer.apple.com/documentation/storekit)
+[![Swift Charts](https://img.shields.io/badge/Swift%20Charts-30B0C7?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/documentation/charts)
+[![Vision](https://img.shields.io/badge/Vision-AF52DE?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/vision)
+[![Core Image](https://img.shields.io/badge/Core%20Image-FF9500?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/coreimage)
+[![WeatherKit](https://img.shields.io/badge/WeatherKit-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/weatherkit)
+[![EventKit](https://img.shields.io/badge/EventKit-FF3B30?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/eventkit)
+[![PhotosUI & PhotoKit](https://img.shields.io/badge/PhotosUI%20%26%20PhotoKit-FF9500?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/photokit)
+
+*Device & system*
+
+[![Core Location & MapKit](https://img.shields.io/badge/Core%20Location%20%26%20MapKit-34C759?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/mapkit)
+[![AVFoundation](https://img.shields.io/badge/AVFoundation-5856D6?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/avfoundation)
+[![Core Motion](https://img.shields.io/badge/Core%20Motion-34C759?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/coremotion)
+[![Core Haptics](https://img.shields.io/badge/Core%20Haptics-AF52DE?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/corehaptics)
+[![Face ID & Touch ID](https://img.shields.io/badge/Face%20ID%20%26%20Touch%20ID-34C759?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/localauthentication)
+[![Sign in with Apple](https://img.shields.io/badge/Sign%20in%20with%20Apple-000000?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/sign-in-with-apple/)
+[![Push Notifications](https://img.shields.io/badge/Push%20Notifications-FF3B30?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/usernotifications)
+[![Background Tasks](https://img.shields.io/badge/Background%20Tasks-5856D6?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/documentation/backgroundtasks)
+[![App Groups & Extensions](https://img.shields.io/badge/App%20Groups%20%26%20Extensions-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/app-extensions/)
+
+*macOS & watchOS*
+
+[![watchOS](https://img.shields.io/badge/watchOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/watchos/)
+[![Menu Bar Apps](https://img.shields.io/badge/Menu%20Bar%20Apps-000000?style=for-the-badge&logo=macos&logoColor=white)](https://developer.apple.com/documentation/swiftui/menubarextra)
+[![Multiple Windows](https://img.shields.io/badge/Multiple%20Windows-000000?style=for-the-badge&logo=macos&logoColor=white)](https://developer.apple.com/documentation/swiftui/windowgroup)
+[![Launch at Login](https://img.shields.io/badge/Launch%20at%20Login-000000?style=for-the-badge&logo=macos&logoColor=white)](https://developer.apple.com/documentation/servicemanagement/smappservice)
+[![Notarization & Developer ID](https://img.shields.io/badge/Notarization%20%26%20Developer%20ID-000000?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/developer-id/)
+
+*Testing & release*
+
+[![XCTest & Swift Testing](https://img.shields.io/badge/XCTest%20%26%20Swift%20Testing-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/xcode/swift-testing/)
+[![XCUITest](https://img.shields.io/badge/XCUITest-147EFB?style=for-the-badge&logo=xcode&logoColor=white)](https://developer.apple.com/documentation/xcuiautomation)
+[![Instruments](https://img.shields.io/badge/Instruments-147EFB?style=for-the-badge&logo=xcode&logoColor=white)](https://developer.apple.com/tutorials/instruments)
+[![SwiftLint](https://img.shields.io/badge/SwiftLint-000000?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/realm/SwiftLint)
+[![Swift Package Manager](https://img.shields.io/badge/Swift%20Package%20Manager-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://www.swift.org/documentation/package-manager/)
 [![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)](https://developer.apple.com/xcode/)
+[![TestFlight](https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/testflight/)
+[![App Store Connect](https://img.shields.io/badge/App%20Store%20Connect-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://developer.apple.com/app-store-connect/)
 
 **Also work with**
 
